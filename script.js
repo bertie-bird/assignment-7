@@ -1,11 +1,13 @@
 console.log("Hello World!");
 // 1. Create an array called favoriteFoods with at least 6 foods you love.
 
-
+let favoriteFoods = ["Tacos", "Currywurst", "Buffalo Chicken", "Sourdough", "Smoked Brisket", "Potato Salad"];
 
 // 2. Loop through the list and print: "One of my favorite foods is ______."
 
-
+for (let food of favoriteFoods) {
+  console.log("One of my favorite foods is " + food + ".");
+}
 
 
 
@@ -14,7 +16,10 @@ console.log("Hello World!");
 // "My #2 favorite food is Sushi"
 // ...etc.
 
-
+let favoriteFoods = ["Tacos", "Currywurst", "Buffalo Chicken", "Sourdough", "Smoked Brisket", "Potato Salad"];
+for (let i = 0; i < favoriteFoods.length; i++ ) {
+  console.log("My #" + (i + 1) + "favorite food is" + favoriteFoods[i]);
+}
 
 
 
@@ -23,11 +28,16 @@ console.log("Hello World!");
     // "I always recommend ____ to friends."
     // "Trust me — ____ is delicious."
 
-
-
-
+function printFoodRecommendation(foodName){
+console.log("Have you ever tried" + foodName + "?");
+console.log("I always recommend" + foodName + "to friends.");
+console.log("Trust me" + foodName + "is delicious.")
+}
 // 4b. Call the function at least 3 times
 
+printFoodRecommendation("Tacos");
+printFoodRecommendation("Currywurst");
+printFoodRecommendation("Buffalo Chicken");
 
 
 // Here's a list of 50 friends' favorite foods:
